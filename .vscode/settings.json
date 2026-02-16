@@ -1,0 +1,13 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^python3 -m venv \\.venv && source \\.venv/bin/activate && pip install -r pipeline/requirements\\.txt && python3 -m pipeline\\.main --input-dir \\. --output-dir site/public$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "mv": true,
+        "/^source \\.venv/bin/activate && python3 -m pipeline\\.main$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}

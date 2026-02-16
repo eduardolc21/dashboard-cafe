@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-02-16T04:58:03.351279+00:00",
+  "periodo": "January 2025 – February 2026",
+  "periodo_corto": "February 2026",
+  "column_mappings": {
+    "veritrade": {
+      "file": "veritrade_cafe_en025_feb026.xlsx",
+      "sheet": "Veritrade",
+      "header_row": 5,
+      "mapping": {
+        "fecha": "Fecha",
+        "volumen_kg": "Kg Neto",
+        "valor_fob_usd": "U$ FOB Tot",
+        "pais_destino": "Pais de Destino",
+        "precio_unitario_usd_kg": "U$ FOB Und 1",
+        "partida": "Partida Aduanera",
+        "exportador": "Exportador"
+      }
+    },
+    "futures": {
+      "file": "USCoffee_Futures_Historical Data.csv",
+      "mapping": {
+        "precio_close": "Price",
+        "fecha": "Date"
+      }
+    },
+    "agricola": {
+      "file": "agricola_diciembre_2025.xlsx",
+      "sheets_used": [
+        "c-18"
+      ]
+    }
+  },
+  "warnings": [
+    "Archivo 'veritrade' encontrado: /home/eduardo/Desktop/Oferta/Proyectos/Dashboard_exportaciones/data_raw/veritrade_cafe_en025_feb026.xlsx",
+    "Archivo 'agricola' encontrado: /home/eduardo/Desktop/Oferta/Proyectos/Dashboard_exportaciones/data_raw/agricola_diciembre_2025.xlsx",
+    "Archivo 'futures' encontrado: /home/eduardo/Desktop/Oferta/Proyectos/Dashboard_exportaciones/data_raw/USCoffee_Futures_Historical Data.csv",
+    "Veritrade: Hoja 'Veritrade' encontrada (preferida)",
+    "Veritrade: headers detectados en fila 5",
+    "Veritrade: filtrado partida 901119: 11242 → 10883 filas",
+    "Futures: 281 filas cargadas",
+    "Precio internacional (col 'Price'): mediana=372.20, detectado como cents/lb → convertido a USD/kg (÷45.3592)",
+    "Agrícola: hoja 'c-18' cargada (62 filas x 64 cols)",
+    "Agrícola: 'Café pergamino' encontrado en fila 3, col 47",
+    "Agrícola: producción nacional café = {'produccion_2024_tm': 358910.14200000005, 'produccion_2025_tm': 373324.132, 'var_pct': 4.02}",
+    "Agrícola: 52 registros regionales extraídos de c-18",
+    "Agrícola: 16 regiones productoras en 2025"
+  ],
+  "archivos_procesados": {
+    "veritrade": "veritrade_cafe_en025_feb026.xlsx",
+    "agricola": "agricola_diciembre_2025.xlsx",
+    "futures": "USCoffee_Futures_Historical Data.csv"
+  }
+}

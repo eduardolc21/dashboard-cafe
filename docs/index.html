@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Café Verde – Perú</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>&#9749; Dashboard Café Verde</h1>
+            <p class="subtitle">Exportaciones peruanas – Partida arancelaria 0901.11.90.00</p>
+            <p class="updated" id="updated">Cargando...</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- KPI Cards -->
+        <section class="kpi-grid" id="kpi-grid">
+            <div class="kpi-card skeleton"><div class="kpi-title">Cargando...</div></div>
+            <div class="kpi-card skeleton"><div class="kpi-title">Cargando...</div></div>
+            <div class="kpi-card skeleton"><div class="kpi-title">Cargando...</div></div>
+            <div class="kpi-card skeleton"><div class="kpi-title">Cargando...</div></div>
+            <div class="kpi-card skeleton"><div class="kpi-title">Cargando...</div></div>
+        </section>
+
+        <!-- Charts -->
+        <section class="charts">
+            <div class="chart-card">
+                <h3>Exportaciones mensuales de café verde</h3>
+                <div class="chart-container">
+                    <canvas id="chart-monthly"></canvas>
+                </div>
+            </div>
+            <div class="chart-row">
+                <div class="chart-card">
+                    <h3>Top 10 destinos por valor FOB</h3>
+                    <div class="chart-container">
+                        <canvas id="chart-destinations"></canvas>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <h3>Producción regional de café pergamino (2025)</h3>
+                    <div class="chart-container">
+                        <canvas id="chart-regions"></canvas>
+                    </div>
+                </div>
+            </div>
+            <div class="chart-card">
+                <h3>Evolución de precios: Internacional vs FOB exportación</h3>
+                <div class="chart-container">
+                    <canvas id="chart-prices"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Insights -->
+        <section class="insights" id="insights-section">
+            <h2>Hallazgos del periodo</h2>
+            <ul id="insights-list">
+                <li>Cargando hallazgos...</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Fuentes: Veritrade, MIDAGRI (c-18), ICE Futures &bull;
+           Datos procesados localmente &bull; No se exponen datos brutos</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "volumen_total",
+    "titulo": "Volumen exportado",
+    "valor": "255,746",
+    "unidad": "toneladas",
+    "detalle": "Jan 2025 – Feb 2026",
+    "disponible": "True"
+  },
+  {
+    "id": "valor_fob",
+    "titulo": "Valor FOB total",
+    "valor": "US$ 1,910.9 M",
+    "unidad": "millones USD",
+    "detalle": "Jan 2025 – Feb 2026",
+    "disponible": "True"
+  },
+  {
+    "id": "precio_fob_promedio",
+    "titulo": "Precio FOB promedio",
+    "valor": "US$ 7.47",
+    "unidad": "USD/kg",
+    "detalle": "Ponderado por volumen",
+    "disponible": true
+  },
+  {
+    "id": "top_mercados",
+    "titulo": "Top 5 mercados",
+    "valor": "ESTADOS UNIDOS",
+    "unidad": "34.3% del FOB",
+    "detalle": "ESTADOS UNIDOS, ALEMANIA, BÉLGICA, CANADÁ, COLOMBIA",
+    "disponible": true,
+    "desglose": [
+      {
+        "pais": "ESTADOS UNIDOS",
+        "valor_fob_usd": 655501129.2,
+        "participacion_pct": 34.3
+      },
+      {
+        "pais": "ALEMANIA",
+        "valor_fob_usd": 308525863.79,
+        "participacion_pct": 16.1
+      },
+      {
+        "pais": "BÉLGICA",
+        "valor_fob_usd": 202985164.97,
+        "participacion_pct": 10.6
+      },
+      {
+        "pais": "CANADÁ",
+        "valor_fob_usd": 183904685.98,
+        "participacion_pct": 9.6
+      },
+      {
+        "pais": "COLOMBIA",
+        "valor_fob_usd": 85867359.82,
+        "participacion_pct": 4.5
+      }
+    ]
+  },
+  {
+    "id": "precio_internacional",
+    "titulo": "Precio internacional",
+    "valor": "US$ 6.61",
+    "unidad": "USD/kg (último cierre)",
+    "detalle": "Promedio periodo: US$ 7.95/kg",
+    "disponible": true
+  },
+  {
+    "id": "produccion_nacional",
+    "titulo": "Producción Nacional (2025)",
+    "valor": "373,324",
+    "unidad": "toneladas",
+    "detalle": "Variación anual: +4.02%",
+    "disponible": true
+  }
+]

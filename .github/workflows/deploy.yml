@@ -1,0 +1,52 @@
+name: Deploy Dashboard to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      # NO se reconstruyen datos en CI.
+      # Los archivos en site/public/ ya fueron generados localmente.
+      - name: Verify public assets exist
+        run: |
+          echo "Verificando archivos públicos..."
+          test -f site/public/kpis.json || { echo "ERROR: kpis.json no encontrado"; exit 1; }
+          test -f site/public/meta.json || { echo "ERROR: meta.json no encontrado"; exit 1; }
+          test -f site/public/insights.json || { echo "ERROR: insights.json no encontrado"; exit 1; }
+          echo "Verificando que NO hay datos brutos..."
+          if find site -iname "*.xlsx" -o -iname "*.csv" | grep -q .; then
+            echo "ERROR: Archivos de datos brutos detectados en site/"
+            exit 1
+          fi
+          echo "OK: Todos los archivos verificados."
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
